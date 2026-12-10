@@ -6,6 +6,7 @@
 # 2026-09-25 - Decrease the framework to what is necessary and move matlotlib to the other setup-file
 # 2026-09-25 - Change indentaiton from 3 spaces to 4 using black
 # 2026-11-05 - Modified for OMS
+# 2026-12-10 - Change to time_discrete_states
 # ------------------------------------------------------------------------------------------------------------------
 
 # -------------------------------------------------------------------------------------------------
@@ -85,7 +86,7 @@ else:
 simulationTime = 1000.0
 
 # Dictionary of time discrete states
-timeDiscreteStates = {}
+time_discrete_states = {}
 
 # Define a minimal compoent list of the model as a starting point for describe('parts')
 component_list_minimum = ["bioreactor", "bioreactor.culture", "bioreactor.broth_decay"]
